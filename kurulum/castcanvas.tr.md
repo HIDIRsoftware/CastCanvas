@@ -30,8 +30,14 @@ Uygulamanın hangi izni neden istediği bölüm 5'te, sık karşılaşılan soru
    <!-- android -->
    **Ayarlar › Hakkında › Bilgisayar kurulumu**.
    <!-- /android -->
-2. **Windows:** `CastCanvas-Setup-Windows.zip`'i indirin, ayıklayın, **CastCanvas-Setup.exe**'yi çalıştırın. Yönetici izni sorulunca **Evet**.
-3. **Mac:** `CastCanvas-Setup-Mac.zip`'i indirin, **CastCanvas Setup** uygulamasını açın. NDI kurulurken Mac parolası bir kez sorulur.
+<!-- ios -->
+2. **Windows:** `CastCanvas-Setup-Windows-iPad.zip`'i indirin, ayıklayın, **CastCanvas-Setup.exe**'yi çalıştırın. Yönetici izni sorulunca **Evet**.
+3. **Mac:** `CastCanvas-Setup-Mac-iPad.zip`'i indirin, **CastCanvas Setup** uygulamasını açın. NDI kurulurken Mac parolası bir kez sorulur.
+<!-- /ios -->
+<!-- android -->
+2. **Windows:** `CastCanvas-Setup-Windows-Android.zip`'i indirin, ayıklayın, **CastCanvas-Setup.exe**'yi çalıştırın. Yönetici izni sorulunca **Evet**.
+3. **Mac:** `CastCanvas-Setup-Mac-Android.zip`'i indirin, **CastCanvas Setup** uygulamasını açın. NDI kurulurken Mac parolası bir kez sorulur.
+<!-- /android -->
 4. Kurulum programı OBS Studio, NDI Runtime ve DistroAV'ı kurar, güvenlik duvarını ve OBS'i ayarlar. Kurulu olanları atlar.
 
 > Windows "bilgisayarınız korundu" derse **Ek bilgi › Yine de çalıştır**. Mac "doğrulanamadı" derse **Sistem Ayarları › Gizlilik ve Güvenlik › Yine de Aç**. Kurulum dosyaları henüz ücretli bir sertifikayla imzalı olmadığı için bu uyarı çıkar.

@@ -10,9 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows.zip"><img alt="Windows kurulumu" src="https://img.shields.io/badge/Windows_10%2F11-Kurulum_%2F_Setup-0078D6?style=for-the-badge"></a>
+  <a href="https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows-iPad.zip"><img alt="Windows + iPad kurulumu" src="https://img.shields.io/badge/Windows_%2B_iPad-Kurulum_%2F_Setup-0078D6?style=for-the-badge"></a>
   &nbsp;
-  <a href="https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac.zip"><img alt="Mac kurulumu" src="https://img.shields.io/badge/macOS_12%2B-Kurulum_%2F_Setup-555555?style=for-the-badge"></a>
+  <a href="https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows-Android.zip"><img alt="Windows + Android tablet kurulumu" src="https://img.shields.io/badge/Windows_%2B_Android_tablet-Kurulum_%2F_Setup-0078D6?style=for-the-badge"></a>
+  <br>
+  <a href="https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac-iPad.zip"><img alt="Mac + iPad kurulumu" src="https://img.shields.io/badge/macOS_%2B_iPad-Kurulum_%2F_Setup-555555?style=for-the-badge"></a>
+  &nbsp;
+  <a href="https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac-Android.zip"><img alt="Mac + Android tablet kurulumu" src="https://img.shields.io/badge/macOS_%2B_Android_tablet-Kurulum_%2F_Setup-555555?style=for-the-badge"></a>
 </p>
 
 <p align="center">
@@ -105,6 +109,7 @@ Kurulum sihirbazı bilgisayarı tek seferde hazırlar:
 - OBS iPad için ayarlanır: kaydı iPad'den başlatma (WebSocket) ve iPad'de canlı OBS görüntüsü (NDI ana çıkışı).
 - **Windows:** güvenlik duvarı izinleri verilir. İsterseniz 5 GHz mobil etkin nokta da açılır (kabloyla bağlanacaksanız gerekmez). OBS'teki iPad tahta kaynağı en düşük gecikmeye alınır.
 - **Mac:** gerekli izinler (Yerel Ağ, Kamera, Mikrofon) tek tek gösterilir. Bitişte iPad'in okutacağı kare kod çıkar.
+- **Kurulum tabletinize göre ayrıdır.** iPad kurulumu, iPad'i USB kablosuyla bağlayabilmeniz için CastCanvas USB köprüsünü (Windows'ta Apple'ın USB desteğini de) kurar: CastCanvas'ın USB kablo desteği olan sürümüyle tahta, OBS kumandası ve tabletteki canlı OBS görüntüsü kablodan gider, Wi-Fi gerekmez. Android tablet kurulumu bunları kurmaz; Android'de kablo, tabletteki **USB bağlantı paylaşımı**dır.
 
 <table>
   <tr>
@@ -115,7 +120,7 @@ Kurulum sihirbazı bilgisayarı tek seferde hazırlar:
 
 | | Windows 10/11 | macOS 12 ve üstü |
 |---|---|---|
-| 1 | [Zip'i indirin](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows.zip). Sağ tık › **Tümünü ayıkla** | [Zip'i indirin](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac.zip). Açılınca **CastCanvas Setup** uygulaması çıkar |
+| 1 | Tabletinize göre zip'i indirin: [**iPad**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows-iPad.zip) · [**Android tablet**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows-Android.zip). Sağ tık › **Tümünü ayıkla** | Tabletinize göre zip'i indirin: [**iPad**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac-iPad.zip) · [**Android tablet**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac-Android.zip). Açılınca **CastCanvas Setup** uygulaması çıkar |
 | 2 | **CastCanvas-Setup.exe**'ye çift tıklayın | Uygulamayı açın |
 | 3 | Windows yönetici izni sorar: **Evet** | NDI kurulurken Mac parolanızı bir kez sorar |
 
@@ -217,10 +222,11 @@ The setup wizard gets your computer ready in one go:
 - Sets up OBS for the iPad: start recording from the iPad (WebSocket) and a live OBS picture on the iPad (NDI main output).
 - **Windows:** adds the firewall permissions. Optionally, it turns on a 5 GHz Mobile Hotspot.
 - **Mac:** walks you through the permissions OBS needs (Local Network, Camera, Microphone). At the end it shows a QR code for the iPad to scan.
+- **There is a separate setup for each tablet.** The iPad setup also installs the CastCanvas USB bridge (and, on Windows, Apple's USB support) so that you can connect the iPad with a USB cable: with the CastCanvas version that supports the USB cable, the board, OBS control and the live OBS picture on the tablet all go over the cable, no Wi-Fi needed. The Android tablet setup does not install these; on Android the cable route is **USB tethering** on the tablet.
 
 | | Windows 10/11 | macOS 12 or later |
 |---|---|---|
-| 1 | [Download the zip](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows.zip). Right-click › **Extract All** | [Download the zip](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac.zip). Opening it gives you the **CastCanvas Setup** app |
+| 1 | Download the zip for your tablet: [**iPad**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows-iPad.zip) · [**Android tablet**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Windows-Android.zip). Right-click › **Extract All** | Download the zip for your tablet: [**iPad**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac-iPad.zip) · [**Android tablet**](https://github.com/HIDIRsoftware/CastCanvas/releases/latest/download/CastCanvas-Setup-Mac-Android.zip). Opening it gives you the **CastCanvas Setup** app |
 | 2 | Double-click **CastCanvas-Setup.exe** | Open the app |
 | 3 | Windows asks for administrator permission: **Yes** | Your Mac asks for your password once while NDI is installed |
 

@@ -30,8 +30,14 @@ Section 5 lists which permissions the app asks for and why; section 6 covers com
    <!-- android -->
    **Settings › About › Computer setup**.
    <!-- /android -->
-2. **Windows:** download `CastCanvas-Setup-Windows.zip`, extract it and run **CastCanvas-Setup.exe**. Answer **Yes** when Windows asks for administrator permission.
-3. **Mac:** download `CastCanvas-Setup-Mac.zip` and open the **CastCanvas Setup** app. It asks for your Mac password once while installing NDI.
+<!-- ios -->
+2. **Windows:** download `CastCanvas-Setup-Windows-iPad.zip`, extract it and run **CastCanvas-Setup.exe**. Answer **Yes** when Windows asks for administrator permission.
+3. **Mac:** download `CastCanvas-Setup-Mac-iPad.zip` and open the **CastCanvas Setup** app. It asks for your Mac password once while installing NDI.
+<!-- /ios -->
+<!-- android -->
+2. **Windows:** download `CastCanvas-Setup-Windows-Android.zip`, extract it and run **CastCanvas-Setup.exe**. Answer **Yes** when Windows asks for administrator permission.
+3. **Mac:** download `CastCanvas-Setup-Mac-Android.zip` and open the **CastCanvas Setup** app. It asks for your Mac password once while installing NDI.
+<!-- /android -->
 4. The setup program installs OBS Studio, NDI Runtime and DistroAV, and configures the firewall and OBS. It skips whatever is already installed.
 
 > If Windows says "Windows protected your PC", choose **More info › Run anyway**. If the Mac says the app "can't be verified", go to **System Settings › Privacy & Security › Open Anyway**. The setup files aren't signed with a paid certificate yet, which is why the warning appears.
